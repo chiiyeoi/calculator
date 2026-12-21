@@ -1,0 +1,66 @@
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: sans-serif;
+}
+
+.calculator {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+b {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+button {
+    width: 70px;
+    height: 60px;
+    margin: 5px;
+    font-size: 20px;
+}
+
+.calculation {
+    margin-top: 20px;
+    padding: 15px;
+}
+
+input {
+    width: 80px;
+    padding: 8px;
+}
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .calculator {
+        width: 100%;
+    }
+
+    b {
+        font-size: 24px;
+    }
+
+    button {
+        width: 17%;
+        height: 50px;
+        margin: 1%;
+        font-size: 16px;
+    }
+
+    .calculation {
+        padding: 5px;
+        margin-top: 15px;
+    }
+
+    input {
+        width: 25%;
+        box-sizing: border-box;
+    }
+
+}
